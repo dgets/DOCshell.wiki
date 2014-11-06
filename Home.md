@@ -5,6 +5,9 @@ Welcome to the DOCshell/dDOC wiki . . .
 Trying to create a wayward home for the old denziens of the **ISCA** and _**DOC**/Citadel BBS_ lineage, and (primarily) _Utopia, Dammit!_ BBS.  This project is written entirely in JavaScript, with customized server-side functionality implemented by [Synchronet's SSJS libraries](http://synchro.net/docs/jsobjs.html).
 
 # Contents
+## dDOC Internals
+[[Message Base Access]]
+
 ## Listings of Off-Site Resources
 [[BBS List]]
 
