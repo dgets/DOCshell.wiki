@@ -10,28 +10,28 @@ Needs substantial revision as far as the OO layout.  Currently everything is loc
 ### Current OO Structure of `msg_base`
 #### Properties
 
-*  `menu`
-* `mprompt`
-* `sprompt`
+* `menu` - menu text
+* `mprompt` - message read prompt text
+* `sprompt` - message entry/save prompt text
 
 #### Methods
 
-* `handler()`
-* `listKnown()`
-* `dispMsg()`
-* `dispNewMsgHdr()`
-* `dispSaveMsgPrompt()`
-* `addMsg()`
-* `mWrite()`
-* `newScan()`
-* `scanSub()`
-* `uniMsgRead()`
+* `handler()` - forwards command to the appropriate methods for entry into the message reading routines
+* `listKnown()` - lists all known message sub-boards (optionally broken down by message base group)
+* `dispMsg()` - displays current message (pause delimited or screendump mode)
+* `dispNewMsgHdr()` - displays initial header for a new message composition
+* `dispSaveMsgPrompt()` - pretty self-explanatory, don't you think?
+* `addMsg()` - handles text entry for a new message to be added
+* `mWrite()` - writes a new message from the aforementioned method to the applicable message base
+* `newScan()` - handles flow control for sequential scanning for new messages
+* `scanSub()` - scans an individual sub-board for new messages
+* `uniMsgRead()` - pending
 
 #### Sub-Objects
-* `read_cmd`
+* `read_cmd` - message read command menu properties & methods
 
 ##### Properties
-* `rcMenu`
+* `rcMenu` - read command menu
 
 ##### Methods
-* `rcChoice()`
+* `rcChoice()` - choice handling from the read command menu
