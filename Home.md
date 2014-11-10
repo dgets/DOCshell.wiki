@@ -6,7 +6,9 @@ Trying to create a wayward home for the old denziens of the **ISCA** and _**DOC*
 
 # Contents
 ## dDOC Internals
-[[Message Base Access]]
+* [[Message Base Access]]
+* [[Xpress Message Functionality]]
+* [[Code Entry/Primary Flow Control]]
 
 ## Listings of Off-Site Resources
 [[BBS List]]
