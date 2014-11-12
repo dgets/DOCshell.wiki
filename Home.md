@@ -6,9 +6,10 @@ Trying to create a wayward home for the old denziens of the **ISCA** and _**DOC*
 
 # Contents
 ## dDOC Internals
-* [[Message Base Access]]
-* [[Xpress Message Functionality]]
-* [[Code Entry/Primary Flow Control]]
+* [[Message Base Access]] - _dmbase.js_ - page needs to be updated to show changes from 11 Nov 14, which also added the following source file to the repository:
+* [[New Message Creation/Poasting]] - _dpoast.js_
+* [[Xpress Message Functionality]] - _dexpress.js_
+* [[Code Entry/Primary Flow Control]] - _ddoc2.js_
 
 ## Listings of Off-Site Resources
 [[BBS List]]
