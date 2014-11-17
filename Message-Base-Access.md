@@ -12,7 +12,6 @@ Needs substantial revision as far as the OO layout.  Currently everything is loc
 
 * `menu` - menu text
 * `mprompt` - message read prompt text
-* `sprompt` - message entry/save prompt text
 
 #### Methods
 
@@ -21,8 +20,6 @@ Needs substantial revision as far as the OO layout.  Currently everything is loc
 * `dispMsg()` - displays current message (pause delimited or screendump mode)
 * `dispNewMsgHdr()` - displays initial header for a new message composition
 * `dispSaveMsgPrompt()` - pretty self-explanatory, don't you think?
-* `addMsg()` - handles text entry for a new message to be added
-* `mWrite()` - writes a new message from the aforementioned method to the applicable message base
 * `newScan()` - handles flow control for sequential scanning for new messages
 * `scanSub()` - scans an individual sub-board for new messages
 * `uniMsgRead()` - pending
