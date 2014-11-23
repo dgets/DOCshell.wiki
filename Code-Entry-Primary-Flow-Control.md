@@ -10,3 +10,24 @@ This one isn't too ate up, from the simplicity of what's been here so far.  I'm 
 
 ### Current OO Structure of `docIface`
 #### Properties
+
+* `menu` - for help access from the main menu
+
+#### Methods
+
+* `getChoice()` - just a wrapper for `console.getkey()` at the moment
+* `doMainMenu()` - displays the main menu
+
+##### Sub-Objects
+
+* `nav` - navigation functionality
+* `util` - general utility
+
+###### `nav` Methods
+
+* `jump()` - switching to a new sub-board/room
+* `chk4Room()` - searches to see if the substring passed exists in any room/sub-board description
+
+###### `util` Methods
+
+* `getRoomList()` - passed true or false for whether confined, returns list of sub objects available
