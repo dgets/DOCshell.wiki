@@ -12,10 +12,12 @@ This one isn't too ate up, from the simplicity of what's been here so far.  I'm 
 #### Properties
 
 * `menu` - for help access from the main menu
+* `sprompt` - prompt for saving messages
 
 #### Methods
 
 * `getChoice()` - just a wrapper for `console.getkey()` at the moment
+* `log_str_n_char()` - nice little function to log a string explaining something (such as that we are at a 'read level' menu instead of primary, and then log the keystroke, as well
 * `doMainMenu()` - displays the main menu
 
 ##### Sub-Objects
@@ -31,3 +33,5 @@ This one isn't too ate up, from the simplicity of what's been here so far.  I'm 
 ###### `util` Methods
 
 * `getRoomList()` - passed true or false for whether confined, returns list of sub objects available
+* `initDdoc()` - passed true or false for whether confined, saves settings for restoration upon shell exit; this will be modified more based on user settings in upcoming versions
+* `quitDdoc()` - restores settings set in `initDdoc()`
