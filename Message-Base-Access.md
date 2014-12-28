@@ -18,19 +18,23 @@ Needs substantial revision as far as the OO layout.  Currently everything is loc
 #### Methods
 **NOTE**: Due to restructuring, many of these methods have been placed (inappropriately) into the _entry_level_ sub-object; this will be fixed soon.
 
-* `handler()` - forwards command to the appropriate methods for entry into the message reading routines
-* `listKnown()` - lists all known message sub-boards (optionally broken down by message base group)
 * `dispMsg()` - displays current message (pause delimited or screendump mode)
-* `dispNewMsgHdr()` - displays initial header for a new message composition
 * `scanSub()` - scans an individual sub-board for new messages
 * `doMPrompt()` - do end of message prompt with dynamic values inserted that were not available w/static property attributes
 
 #### Sub-Objects
-* `entry_level` - methods utilized when dropping through the main menuing system
+##### `read_cmd`
+Currently only populated by `rcChoice()` handling passing off of various menu options from the read sub-menu level
 
-##### Properties
-* `handler` - is passed the keystroke command and activates the appropriate method accordingly
+###### Properties
 * `rcMenu` - read command menu
 
-##### Methods
+###### Methods
 * `rcChoice()` - choice handling from the read command menu
+
+##### `entry_level` - methods utilized when dropping through the main menuing system
+
+###### Methods
+* `handler()` - forwards command to the appropriate methods for entry into the message reading routines
+* `listKnown()` - lists all known message sub-boards (optionally broken down by message base group)
+
