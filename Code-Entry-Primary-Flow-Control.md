@@ -29,6 +29,7 @@ This one isn't too ate up, from the simplicity of what's been here so far.  I'm 
 
 * `jump()` - switching to a new sub-board/room
 * `chk4Room()` - searches to see if the substring passed exists in any room/sub-board description
+* `skip()` - disregards anything unread in the current room (no pointer modification), pulls a room list, moves to the next room in the list in a linear fashion
 
 ###### `util` Methods
 
