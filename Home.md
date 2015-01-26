@@ -9,6 +9,7 @@ Trying to create a wayward home for the old denziens of the **ISCA** and _**DOC*
 * [[New Message Creation/Poasting]] - _dpoast.js_
 * [[Xpress Message Functionality]] - _dexpress.js_
 * [[Code Entry/Primary Flow Control]] - _ddoc2.js_
+* [[Per User Data Recording and Modification]] - _dperuser.js_
 
 For more information, check out the Pivotal tracker project that I'm setting up for continued development on this codebase, available at [DDoc Command Shell for Synchronet BBS](https://www.pivotaltracker.com/n/projects/1206002)
 
