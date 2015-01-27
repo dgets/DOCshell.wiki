@@ -6,8 +6,6 @@ At first it was just the primary menu hooks and general flow loop that existed i
 ## Layout
 This one isn't too ate up, from the simplicity of what's been here so far.  I'm doing my best to try to keep it clean as I go.
 
-### Global Level Debauchery
-
 ### Current OO Structure of `docIface`
 #### Properties
 
