@@ -8,4 +8,5 @@ The array _debug_, under each username,  will be associative to booleans in the 
 * message scan
 * instant messaging
 * navigation
+* per-user/file IO
 * misc
