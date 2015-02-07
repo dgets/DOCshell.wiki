@@ -8,6 +8,8 @@ This file is for any of the per-user informational setting/display routines, as 
 ### Layout
 
 #### Current OO structure of `userRecords`
+See also: [[JSON User Record Structure]]
+
 ##### Properties
 * `maxInfoLines` - for the user's 'i'nfo field
 * `doingChars` - how many characters can be utilized for the 'd'oing field (once implemented)
