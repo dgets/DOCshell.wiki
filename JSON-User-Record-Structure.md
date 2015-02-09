@@ -1,13 +1,12 @@
 # User Record Structure
 
-# Debuggers Record Structure
-The array _debug_, under each username,  will be associative to booleans in the following areas:
-
 * **user.name**
-  * flow_control
-  * message_posting
-  * message_scan
-  * instant_messaging
-  * navigation
-  * file_io -- **NOTE**: This also currently contains the _per-user_ records, as it's a cluster-effbomb in there
-  * misc
+  * _debug_ -- all values below here are booleans (obviously)
+    * flow_control
+    * message_posting
+    * message_scan
+    * instant_messaging
+    * navigation
+    * file_io -- **NOTE**: This also currently contains the _per-user_ records, as it's a cluster-effbomb in there
+    * misc
+  * _info_ -- text blob of up to 5 lines in order to allow the user to set their profile information
