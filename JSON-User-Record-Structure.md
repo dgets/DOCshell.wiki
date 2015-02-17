@@ -1,7 +1,7 @@
 # User Record Structure
 
 * **user**
-  * _user.name_
+  * _user.alias_
 * **debug** -- all values below here are booleans (obviously)
     * flow_control
     * message_posting
