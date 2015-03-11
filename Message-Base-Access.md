@@ -23,6 +23,7 @@ Needs substantial revision as far as the OO layout.  Currently everything is loc
 * `doMPrompt()` - do end of message prompt with dynamic values inserted that were not available w/static property attributes
 * `openNewMBase()` - handles the chunk of code from `scanSub()` that was being repeatedly called when opening a new sub and testing for errors
 * `verifyBounds()` - is supposed to make sure that `scanSub()` is within legit bounds when looking for new messages
+* `readNew()` - checks if message base has new messages and initiates a new message scan via `nav.findNew()`
 
 #### Sub-Objects
 ##### `read_cmd`
