@@ -13,9 +13,6 @@ See also: [[JSON User Record Structure]]
 * `maxInfoLines` - total number of lines allowed for room info
 * `userRoomSettingsFilename` - file for JSON blobs regarding per-room settings per-user (ie 'z'apped rooms list, etc)
 
-##### Methods
-* `snagUserZappedRooms()` - **NOTE**: This needs to be moved under the sub-object `fileIO` below
-
 ##### Sub-Objects
 ###### `roomRecords`
 * `defaultSettings()` - ripe for the filling
@@ -31,3 +28,4 @@ See also: [[JSON User Record Structure]]
 ####### Methods
 * `stripNRead()` - strips comments/headers from JSON blob to read from
 * `snagRoomInfoBlob()` - opens, parses the JSON once stripped, returns the appropriate object
+* `snagUserZappedRooms()` - self-explanatory, returning the correct blob, etc
