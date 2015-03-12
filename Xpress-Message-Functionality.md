@@ -7,15 +7,11 @@ Various methods, etc, exist in this file that are necessary for proper determina
 ### Current OO Structure
 #### Sub-objects
 ##### `wholist`
-###### Properties
-
-* `debugging` - boolean derp
-
 ###### Methods
 
 * `populate()` - populates a list (returned in an `Array()`) of the users currently online
-* `list_long()` - a 'long' version of the wholist (bound to _w_, as per _vDOC_ standards); for now this is not formatted exactly like _vDOC_, it is simply tied in to the equivalent BBS active user node(s) functionality through the API
-* `list_short()` - my own, short, version of the wholist; it needs a little bit of work but is certainly functional
+* `list_long()` - a 'long' version of the wholist, which is now custom code to make the wholist look as much like standard or _vDOC_ as possible; for instance, the _doing_ field is now implemented. **NOTE**: This method is a monolith and needs to be chopped up a bit
+* `list_short()` - my own, short, version of the wholist; it needs a little bit of work but is certainly functional; now implements multi-columns
 
 ##### `express`
 
