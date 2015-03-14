@@ -4,7 +4,7 @@
 This particular block is to be used for holding informational record schema and routines used for accessing data such as each room's particular 'i'nfo field, lists of users' zapped rooms, etc.
 
 ### Layout
-See also: [[JSON User Record Structure]]
+See also: [[JSON Room/User Record Structure]]
 
 #### Current OO Structure of `roomData`
 ##### Properties
