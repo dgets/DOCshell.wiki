@@ -26,6 +26,7 @@ See also: [[JSON Room/User Record Structure]]
 * `userZapRecFilename`
 
 ####### Methods
+* `saveRoomInfo()` - saves the text array passed as the new room info
 * `stripNRead()` - strips comments/headers from JSON blob to read from
 * `snagRoomInfoBlob()` - opens, parses the JSON once stripped, returns the appropriate object
 * `snagUserZappedRooms()` - self-explanatory, returning the correct blob, etc
