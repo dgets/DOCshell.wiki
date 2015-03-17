@@ -1,5 +1,7 @@
 Just dumping it in here right now until I have a little motivation to do things more thoroughly.
 
+**NOTE**: The following _defaultSettings_ functionality is tucked under the room's **code**.
+
 ```
   roomRecords : {
         /*
@@ -8,8 +10,8 @@ Just dumping it in here right now until I have a little motivation to do things 
          */
     defaultSettings : function() {
         var settings = {
-          moderator : "none set",
-          infoCreationDate : "",
+          moderator : null,
+          infoCreationDate : null,
           info : []
         }
     }
