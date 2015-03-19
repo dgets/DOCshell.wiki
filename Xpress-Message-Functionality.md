@@ -10,6 +10,7 @@ Various methods, etc, exist in this file that are necessary for proper determina
 ###### Methods
 
 * `populate()` - populates a list (returned in an `Array()`) of the users currently online
+* `reportOnlineTime()` - returns a string properly formatted for the long wholist consisting of the hours:minutes that a user has been online
 * `list_long()` - a 'long' version of the wholist, which is now custom code to make the wholist look as much like standard or _vDOC_ as possible; for instance, the _doing_ field is now implemented. **NOTE**: This method is a monolith and needs to be chopped up a bit
 * `list_short()` - my own, short, version of the wholist; it needs a little bit of work but is certainly functional; now implements multi-columns
 
