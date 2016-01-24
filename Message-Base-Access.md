@@ -18,7 +18,7 @@ Needs substantial revision as far as the OO layout.  Currently everything is loc
 * `menu` - end of message/finished reading menu
 
 #### Methods
-**NOTE**: Due to restructuring, many of these methods have been placed (inappropriately) into the _entry_level_ sub-object; this will be fixed soon.
+**NOTE**: Due to restructuring, many of these methods have been placed (inappropriately) into the _entry_level_ sub-object; this will be fixed soon.  Also, pending a rewrite, these are totally fucked up and stepping all over each others' toes.  I'm going to make sure that I've got the prototypes figured out before I implement them, then gut them, and rewrite them to work together a little bit better.
 
 * [[dispMsg()]] - displays current message (pause delimited or screendump mode)
 * [[scanSub()]] - scans an individual sub-board for new messages
